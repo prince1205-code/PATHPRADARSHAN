@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #05070a;
+  color: white;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+@import "maplibre-gl/dist/maplibre-gl.css";
